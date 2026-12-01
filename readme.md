@@ -13,6 +13,10 @@
 
 ## 2025
 
-- ??/12 days
+- 11/12 days
 - ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 
+## 2026
+
+- ??/12 days
+- ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
